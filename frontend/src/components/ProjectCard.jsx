@@ -3,17 +3,14 @@ import { ArrowDownRight, ArrowUpRight, Github, LockKeyhole } from "lucide-react"
 function ProjectArtwork({ id }) {
   if (id === "agromart") {
     return (
-      <div className="artwork artwork-agro" aria-label="Illustrated preview of an agricultural marketplace">
-        <div className="mini-window">
-          <div className="mini-topbar"><i /><i /><i /><span>agromart.pk</span></div>
-          <div className="mini-store">
-            <div className="mini-store-nav"><b>agro<span>mart</span></b><small>Seeds　Tools　Produce</small><span className="mini-pill">Marketplace</span></div>
-            <div className="produce-scene"><span>🌾</span><span>🥬</span><span>🍊</span></div>
-            <div className="mini-caption"><small>GROW BETTER, TOGETHER</small><b>From the farm<br />to your table.</b><i>Explore marketplace ↗</i></div>
-            <div className="produce-cards"><span /><span /><span /></div>
-          </div>
-        </div>
-        <div className="artwork-tag">A marketplace for agriculture</div>
+      <div className="artwork artwork-agro">
+        <img
+          className="agromart-screenshot"
+          src="/images/agromart-marketplace.png"
+          alt="AgroMart Pakistan agricultural marketplace showing its product catalog"
+          loading="lazy"
+          decoding="async"
+        />
       </div>
     );
   }
